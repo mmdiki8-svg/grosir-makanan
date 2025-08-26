@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grosir Makanan Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        header {
+            background-color: #FFB74D;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        section {
+            margin: 20px;
+        }
+        .product {
+            display: inline-block;
+            width: 30%;
+            margin: 10px;
+            padding: 10px;
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .product:hover {
+            transform: scale(1.05);
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .product h3 {
+            color: #333;
+        }
+        .product p {
+            color: #555;
+        }
+        .price {
+            font-size: 1.3em;
+            color: #FF6347;
+            margin: 10px 0;
+        }
+        .buy-btn {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .buy-btn:hover {
+            background-color: #45a049;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Grosir Makanan Online</h1>
+        <p>Menjual Makanan Berkualitas dengan Harga Grosir</p>
+    </header>
+
+    <section>
+        <h2>Produk Makanan Kami</h2>
+        <div class="container">
+            <!-- Produk 1 -->
+            <div class="product">
+                <img src="camilan.jfif" alt="Camilan Grosir">
+                <h3>Camilan Ringan</h3>
+                <p>Camilan ringan berkualitas tinggi yang cocok untuk berbagai acara dan kebutuhan.</p>
+                <p class="price">Rp 50.000/kg</p>
+                <a href="#" class="buy-btn">Beli Sekarang</a>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="product">
+                <img src="minuman.webp" alt="Minuman Grosir">
+                <h3>Minuman Sehat</h3>
+                <p>Minuman sehat dalam jumlah besar, ideal untuk konsumsi dalam acara atau kebutuhan usaha.</p>
+                <p class="price">Rp 30.000/liter</p>
+                <a href="#" class="buy-btn">Beli Sekarang</a>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="product">
+                <img src="makanan kering.webp" alt="Makanan Kering Grosir">
+                <h3>Makanan Kering</h3>
+                <p>Berbagai jenis makanan kering untuk kebutuhan usaha atau konsumsi keluarga dalam jumlah banyak.</p>
+                <p class="price">Rp 70.000/kg</p>
+                <a href="#" class="buy-btn">Beli Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p style="text-align: center; padding: 20px; background-color: #333; color: white;">&copy; 2025 Grosir Makanan Online</p>
+    </footer>
+</body>
+</html>
